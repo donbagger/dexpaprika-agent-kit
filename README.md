@@ -51,7 +51,7 @@ python market_chat.py "What are the top 3 WETH pools on Ethereum by 24h volume?"
 python market_chat.py   # or chat interactively
 ```
 
-Python 3.10 or newer.
+Python 3.11 or newer.
 
 ## How it works
 
@@ -95,7 +95,7 @@ python -m unittest -v   # offline: fake MCP session and model, recorded tool res
 python smoke.py         # live: every agent's DexPaprika calls, no model
 ```
 
-The [daily workflow](.github/workflows/daily.yml) runs the offline tests on Python 3.10 to
+The [daily workflow](.github/workflows/daily.yml) runs the offline tests on Python 3.11 to
 3.13 on every push, and [`smoke.py`](smoke.py) against the live server on every push to
 `main` and every morning. If the
 badge at the top is green, the code here works today.
