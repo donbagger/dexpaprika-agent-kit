@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Notes for coding agents (Claude Code, Codex, Cursor and the like) working in this repo.
+Notes for coding agents (Claude Code, Codex, Grok Build and the like) working in this repo.
 
 ## Setup and checks
 
