@@ -119,7 +119,7 @@ Coding agents working on this repo should read [AGENTS.md](AGENTS.md) first.
 ## Also
 
 - [dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp): the MCP server, to run
-  locally with `npx dexpaprika-mcp@latest` or add to Claude, Cursor and other MCP clients
+  locally with `npx dexpaprika-mcp@latest` or add to Claude, Grok Build (formerly Cursor) and other MCP clients
 - [DexPaprika docs](https://docs.dexpaprika.com): the REST API behind it
 - [pool-pulse](https://github.com/donbagger/pool-pulse): the most traded pools on a network,
   a Node CLI on the REST API
